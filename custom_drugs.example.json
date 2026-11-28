@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Example Drug",
+    "category": "Allergy (example)",
+    "max_single_mg": 10,
+    "adult_max_daily_mg": 20,
+    "elderly_max_daily_mg": 20,
+    "max_mg_per_kg_day": null,
+    "scheduled_max_times": 2,
+    "min_age": 5,
+    "dose_spec": {
+      "type": "age_band",
+      "bands": [
+        [
+          12,
+          5
+        ]
+      ],
+      "default": 10
+    },
+    "note": "Example only - not a real recommendation.",
+    "supports_occasional": true,
+    "prn_max_times": 2,
+    "prn_min_gap_h": 8,
+    "prn_max_days": 3,
+    "scheduled_days_adult": 5,
+    "scheduled_days_child": 3
+  }
+]
